@@ -140,3 +140,6 @@ payload:
   - DOMAIN-SUFFIX,aliapp.org
   - DOMAIN-SUFFIX,kuaishouzt.com
   - DOMAIN-SUFFIX,jddebug.com
+
+# Taobao / Xianyu
+  - DOMAIN-SUFFIX,mmstat.com
