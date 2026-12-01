@@ -197,6 +197,8 @@ DOMAIN-SUFFIX,iosapps.itunes.apple.com
 DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,iosapps.itunes.apple.com.download.ks-cdn.com
 DOMAIN-SUFFIX,iosapps.itunes.apple.com.m.alikunlun.net
+DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
+DOMAIN-SUFFIX,downloaddispatch.g.aaplimg.com
 DOMAIN-SUFFIX,ioshost.qtlcdn.com
 DOMAIN-SUFFIX,appledownload.qtlcdn.com
 DOMAIN-SUFFIX,gslb.ksyuncdn.com

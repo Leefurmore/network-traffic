@@ -197,6 +197,8 @@ HOST-SUFFIX,iosapps.itunes.apple.com,Force_Direct
 HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,Force_Direct
 HOST-SUFFIX,iosapps.itunes.apple.com.download.ks-cdn.com,Force_Direct
 HOST-SUFFIX,iosapps.itunes.apple.com.m.alikunlun.net,Force_Direct
+HOST-SUFFIX,downloaddispatch.itunes.apple.com,Force_Direct
+HOST-SUFFIX,downloaddispatch.g.aaplimg.com,Force_Direct
 HOST-SUFFIX,ioshost.qtlcdn.com,Force_Direct
 HOST-SUFFIX,appledownload.qtlcdn.com,Force_Direct
 HOST-SUFFIX,gslb.ksyuncdn.com,Force_Direct
