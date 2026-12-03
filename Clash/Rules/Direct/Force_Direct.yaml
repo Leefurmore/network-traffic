@@ -125,6 +125,7 @@ payload:
   - DOMAIN-SUFFIX,openwrt.ai
   - DOMAIN-SUFFIX,logitech.io
   - DOMAIN-SUFFIX,logitech.zendesk.com
+  - DOMAIN-SUFFIX,delldisplaymanager.com
   - DOMAIN-SUFFIX,delldisplaymanagermac.com
   - DOMAIN-SUFFIX,delldisplaymanagerwindows.com
   - DOMAIN-SUFFIX,dyndns.com

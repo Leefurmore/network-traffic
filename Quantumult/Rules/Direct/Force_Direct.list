@@ -211,6 +211,7 @@ HOST-SUFFIX,kyarucloud.moe,Force_Direct
 HOST-SUFFIX,openwrt.ai,Force_Direct
 HOST-SUFFIX,logitech.io,Force_Direct
 HOST-SUFFIX,logitech.zendesk.com,Force_Direct
+HOST-SUFFIX,delldisplaymanager.com,Force_Direct
 HOST-SUFFIX,delldisplaymanagermac.com,Force_Direct
 HOST-SUFFIX,delldisplaymanagerwindows.com,Force_Direct
 HOST-SUFFIX,dyndns.com,Force_Direct
