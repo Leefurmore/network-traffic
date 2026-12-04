@@ -95,6 +95,8 @@ DOMAIN,d1p3l8avfvl911.cloudfront.net
 DOMAIN,d2j70rjowr357q.cloudfront.net
 DOMAIN,d2yetrest76cgq.cloudfront.net
 DOMAIN,d3rezogeioh4hp.cloudfront.net
+DOMAIN,d19lcexmuvlubn.cloudfront.net
+DOMAIN,d2gl7kk0adkeeq.cloudfront.net
 DOMAIN,trycloudflare.com
 DOMAIN,cloudflare-ech.com
 DOMAIN,cloudflareclient.com
@@ -124,6 +126,18 @@ DOMAIN,gc-gcp-u.leefurmore.com
 DOMAIN,bn-gcp-u.leefurmore.com
 DOMAIN,argo-gcp-u-l.leefurmore.com
 DOMAIN,argo-gcp-u-x.leefurmore.com
+
+DOMAIN,oci-u.leefurmore.com
+DOMAIN,oci-u-tr.leefurmore.com
+DOMAIN,oci-u-xr.leefurmore.com
+DOMAIN,aws-oci-u.leefurmore.com
+DOMAIN,cf-oci-u.leefurmore.com
+DOMAIN,gc-oci-u.leefurmore.com
+DOMAIN,bn-oci-u.leefurmore.com
+DOMAIN,argo-oci-l.leefurmore.com
+DOMAIN,argo-oci-v.leefurmore.com
+DOMAIN,argo-oci-t.leefurmore.com
+DOMAIN,argo-oci-x.leefurmore.com
 
 DOMAIN,rn-u.leefurmore.com
 DOMAIN,rn-u-tr.leefurmore.com

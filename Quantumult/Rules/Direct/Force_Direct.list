@@ -95,6 +95,8 @@ HOST,d1p3l8avfvl911.cloudfront.net,Force_Direct
 HOST,d2j70rjowr357q.cloudfront.net,Force_Direct
 HOST,d2yetrest76cgq.cloudfront.net,Force_Direct
 HOST,d3rezogeioh4hp.cloudfront.net,Force_Direct
+HOST,d19lcexmuvlubn.cloudfront.net,Force_Direct
+HOST,d2gl7kk0adkeeq.cloudfront.net,Force_Direct
 HOST,trycloudflare.com,Force_Direct
 HOST,cloudflare-ech.com,Force_Direct
 HOST,cloudflareclient.com,Force_Direct
@@ -124,6 +126,18 @@ HOST,gc-gcp-u.leefurmore.com,Force_Direct
 HOST,bn-gcp-u.leefurmore.com,Force_Direct
 HOST,argo-gcp-u-l.leefurmore.com,Force_Direct
 HOST,argo-gcp-u-x.leefurmore.com,Force_Direct
+
+HOST,oci-u.leefurmore.com,Force_Direct
+HOST,oci-u-tr.leefurmore.com,Force_Direct
+HOST,oci-u-xr.leefurmore.com,Force_Direct
+HOST,aws-oci-u.leefurmore.com,Force_Direct
+HOST,cf-oci-u.leefurmore.com,Force_Direct
+HOST,gc-oci-u.leefurmore.com,Force_Direct
+HOST,bn-oci-u.leefurmore.com,Force_Direct
+HOST,argo-oci-l.leefurmore.com,Force_Direct
+HOST,argo-oci-v.leefurmore.com,Force_Direct
+HOST,argo-oci-t.leefurmore.com,Force_Direct
+HOST,argo-oci-x.leefurmore.com,Force_Direct
 
 HOST,rn-u.leefurmore.com,Force_Direct
 HOST,rn-u-tr.leefurmore.com,Force_Direct
