@@ -55,9 +55,6 @@ payload:
 # Host
   - DOMAIN,homeassistant
 
-# Personal
-  - DOMAIN-SUFFIX,leefurmore.com
-
 # CN Site
   - DOMAIN-KEYWORD,china
   - DOMAIN-SUFFIX,cn

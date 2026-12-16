@@ -1,6 +1,20 @@
 # Server_List
 payload:
-# Server
+# Home Server
+  - DOMAIN,alist.leefurmore.com
+  - DOMAIN,alist-v6.leefurmore.com
+  - DOMAIN,ha.leefurmore.com
+  - DOMAIN,ha-v6.leefurmore.com
+  - DOMAIN,nas.leefurmore.com
+  - DOMAIN,nas-v6.leefurmore.com
+  - DOMAIN,dav-nas.leefurmore.com
+  - DOMAIN,dav-nas-v6.leefurmore.com
+  - DOMAIN,tools.leefurmore.com
+  - DOMAIN,tools-v6.leefurmore.com
+  - DOMAIN,wgn-v6.leefurmore.com
+  - DOMAIN,wgn-r5s-v6.leefurmore.com
+
+# Proxy Server
   - DOMAIN,ds9vblvlgbrd1.cloudfront.net
   - DOMAIN,d41y1wffitt9g.cloudfront.net
   - DOMAIN,d21vsqhdbhpr8c.cloudfront.net

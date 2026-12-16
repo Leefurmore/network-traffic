@@ -90,7 +90,21 @@ IP6-CIDR,2001:4860:4860::8844/128,Force_Direct
 IP6-CIDR,2a10:50c0::1:ff/128,Force_Direct
 IP6-CIDR,2a10:50c0::2:ff/128,Force_Direct
 
-# Server
+# Home Server
+HOST,alist.leefurmore.com,Force_Direct
+HOST,alist-v6.leefurmore.com,Force_Direct
+HOST,ha.leefurmore.com,Force_Direct
+HOST,ha-v6.leefurmore.com,Force_Direct
+HOST,nas.leefurmore.com,Force_Direct
+HOST,nas-v6.leefurmore.com,Force_Direct
+HOST,dav-nas.leefurmore.com,Force_Direct
+HOST,dav-nas-v6.leefurmore.com,Force_Direct
+HOST,tools.leefurmore.com,Force_Direct
+HOST,tools-v6.leefurmore.com,Force_Direct
+HOST,wgn-v6.leefurmore.com,Force_Direct
+HOST,wgn-r5s-v6.leefurmore.com,Force_Direct
+
+# Proxy Server
 HOST,ds9vblvlgbrd1.cloudfront.net,Force_Direct
 HOST,d41y1wffitt9g.cloudfront.net,Force_Direct
 HOST,d21vsqhdbhpr8c.cloudfront.net,Force_Direct
@@ -156,9 +170,6 @@ HOST,argo-oci-x.leefurmore.com,Force_Direct
 HOST-SUFFIX,micron-qwer.com,Force_Direct
 HOST-SUFFIX,f5b2c3f28edd4e9880ada3382f4453e8.com,Force_Direct
 HOST-SUFFIX,mhlnf.cn,Force_Direct
-
-# Personal
-HOST-SUFFIX,leefurmore.com,Force_Direct
 
 # CN Site
 HOST-KEYWORD,china,Force_Direct
